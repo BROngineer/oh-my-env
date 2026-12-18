@@ -12,6 +12,8 @@
     }
   ],
   "mise": {
-    "fileMatch": ["^configs/conf\\.d/.*\\.toml$"]
+    "managerFilePatterns": [
+      "/^configs/conf\\.d/.*\\.toml$/"
+    ]
   }
 }
