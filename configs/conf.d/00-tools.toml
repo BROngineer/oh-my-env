@@ -21,7 +21,7 @@ atuin = {
     '''
 }
 kubectl = {
-    version = "1.37.3",
+    version = "1.38.0",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && kubectl completion zsh > ${HOME}/.local/share/zsh/completions/_kubectl"
 }
 clusterctl = {
