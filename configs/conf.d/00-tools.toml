@@ -30,7 +30,7 @@ clusterctl = {
 }
 awscli = "2.44.3"
 yq = {
-    version = "4.54.3",
+    version = "4.55.1",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && yq completion zsh > ${HOME}/.local/share/zsh/completions/_yq"
 }
 gcloud = "588.0.0"
