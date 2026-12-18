@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.6.4](https://github.com/BROngineer/oh-my-env/compare/v1.6.3...v1.6.4) (2026-12-18)
+
+
+### Miscellaneous
+
+* **deps:** migrate Renovate config ([#147](https://github.com/BROngineer/oh-my-env/issues/147)) ([6c0e30b](https://github.com/BROngineer/oh-my-env/commit/6c0e30bfeecfd2620e7a5e9b4855abd47fde0d74))
+* **deps:** update dependency argocd to v3.6.7 ([#142](https://github.com/BROngineer/oh-my-env/issues/142)) ([c122be2](https://github.com/BROngineer/oh-my-env/commit/c122be286ab6d77630d3d3d1add7331e7d3c9ead))
+* **deps:** update dependency clusterctl to v1.15.1 ([#144](https://github.com/BROngineer/oh-my-env/issues/144)) ([ff96a7a](https://github.com/BROngineer/oh-my-env/commit/ff96a7af8594ec7fe7536e908a8174361dbce7e4))
+* **deps:** update dependency go to v1.27.5 ([#143](https://github.com/BROngineer/oh-my-env/issues/143)) ([9105098](https://github.com/BROngineer/oh-my-env/commit/910509888497bf4250fcf4d9f8447034c977269f))
+* **deps:** update dependency kubectl to v1.38.0 ([#145](https://github.com/BROngineer/oh-my-env/issues/145)) ([f36cbdb](https://github.com/BROngineer/oh-my-env/commit/f36cbdbc53e2a5e84c3c34c81d81a8c9f8e1e2c1))
+* **deps:** update dependency yq to v4.55.1 ([#146](https://github.com/BROngineer/oh-my-env/issues/146)) ([7b93278](https://github.com/BROngineer/oh-my-env/commit/7b93278f8fef9cc6e7d46f02713b57f7d26bfe15))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#141](https://github.com/BROngineer/oh-my-env/issues/141)) ([434cbb1](https://github.com/BROngineer/oh-my-env/commit/434cbb1112a92dc29d045ff1aa86ea3faeb54e03))
+
 ## [1.6.3](https://github.com/BROngineer/oh-my-env/compare/v1.6.2...v1.6.3) (2026-12-18)
 
 
