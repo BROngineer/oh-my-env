@@ -5,7 +5,7 @@ argocd = {
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && argocd completion zsh > ${HOME}/.local/share/zsh/completions/_argocd"
 }
 gh = {
-    version = "2.106.0",
+    version = "2.108.0",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && gh completion -s zsh > ${HOME}/.local/share/zsh/completions/_gh"
 }
 lfk = {
@@ -13,7 +13,7 @@ lfk = {
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && lfk completion zsh > ${HOME}/.local/share/zsh/completions/_lfk"
 }
 atuin = {
-    version = "18.25.1",
+    version = "18.29.0",
     postinstall = '''
         mkdir -p ${HOME}/.local/share/zsh/completions && \
         atuin gen-completions --shell zsh > ${HOME}/.local/share/zsh/completions/_atuin && \
@@ -28,20 +28,20 @@ clusterctl = {
     version = "1.14.4",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && clusterctl completion zsh > ${HOME}/.local/share/zsh/completions/_clusterctl"
 }
-awscli = "2.39.6"
+awscli = "2.44.3"
 yq = {
     version = "4.54.3",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && yq completion zsh > ${HOME}/.local/share/zsh/completions/_yq"
 }
 gcloud = "588.0.0"
 azure-cli = "2.94.1"
-pipx = "1.18.19"
+pipx = "1.21.8"
 pytest = "9.1.1"
-python = "3.14.8"
+python = "3.15.3"
 krew = "v0.5.0"
-uv = "0.13.10" # required by the azure-cli
+uv = "0.14.0" # required by the azure-cli
 helm = {
-    version = "4.3.2",
+    version = "4.3.3",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && helm completion zsh > ${HOME}/.local/share/zsh/completions/_helm"
 }
 direnv = "2.38.2"
@@ -50,7 +50,7 @@ kind = {
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && kind completion zsh > ${HOME}/.local/share/zsh/completions/_kind"
 }
 claude = {
-    version = "2.1.332",
+    version = "2.1.352",
     minimum_release_age = "0s"
 }
 
