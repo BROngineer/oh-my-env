@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.5](https://github.com/BROngineer/oh-my-env/compare/v1.6.4...v1.6.5) (2026-12-19)
+
+
+### Miscellaneous
+
+* **deps:** update dependency awscli to v2.44.5 ([#150](https://github.com/BROngineer/oh-my-env/issues/150)) ([42339f2](https://github.com/BROngineer/oh-my-env/commit/42339f2b73cc13b809297cbf4d6a4a0601f351ec))
+* **deps:** update googleapis/release-please-action digest to 27f1e90 ([#149](https://github.com/BROngineer/oh-my-env/issues/149)) ([5202760](https://github.com/BROngineer/oh-my-env/commit/52027608fa93c332242c39437f91a94d64df9f1d))
+
 ## [1.6.4](https://github.com/BROngineer/oh-my-env/compare/v1.6.3...v1.6.4) (2026-12-18)
 
 
