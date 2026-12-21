@@ -37,7 +37,12 @@ The script also:
 
 `bootstrap.toml` declares `oh-my-env` itself as a `github:` tool with a
 `postinstall` hook, so `mise up` fetches this repo's release assets and
-drops any `configs/*.toml` and `configs/conf.d/*.toml` they contain into 
+drops any `configs/mise/*.toml` and `configs/mise/conf.d/*.toml` they contain into 
 `~/.config/mise/` — letting the rest of the global config (settings, 
 other tools, etc.) be delivered and updated through mise itself, rather 
 than through this installer.
+
+The release asset `oh-my-env-configs.tar.gz` holds the contents of
+`configs/mise/` at the archive root and each other `configs/<app>/`
+folder as `<app>/`. The `postinstall` hook copies `lfk/` to
+`~/.config/lfk/`.

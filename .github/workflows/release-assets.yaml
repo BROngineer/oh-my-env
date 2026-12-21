@@ -14,7 +14,19 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: build configs tarball
-        run: tar -czf oh-my-env-configs.tar.gz configs
+        # mise files stay at the archive root because already installed
+        # postinstall hooks copy $MISE_TOOL_INSTALL_PATH/* into ~/.config/mise.
+        run: |
+          mkdir dist
+          cp -R configs/mise/. dist/
+          for dir in configs/*/; do
+            app="$(basename "$dir")"
+            if [ "$app" != "mise" ]; then
+              cp -R "$dir" "dist/${app}"
+            fi
+          done
+          find dist -mindepth 1 -maxdepth 1 -printf '%P\0' \
+            | tar -czf oh-my-env-configs.tar.gz -C dist --null -T -
       - name: upload release asset
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
