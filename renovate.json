@@ -13,7 +13,7 @@
   ],
   "mise": {
     "managerFilePatterns": [
-      "/^configs/conf\\.d/.*\\.toml$/"
+      "/^configs/mise/conf\\.d/.*\\.toml$/"
     ]
   }
 }
