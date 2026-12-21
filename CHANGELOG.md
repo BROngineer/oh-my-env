@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1](https://github.com/BROngineer/oh-my-env/compare/v1.7.0...v1.7.1) (2026-12-21)
+
+
+### Miscellaneous
+
+* **deps:** update dependency pipx to v1.22.0 ([#153](https://github.com/BROngineer/oh-my-env/issues/153)) ([b8fd161](https://github.com/BROngineer/oh-my-env/commit/b8fd161911a479e385f044f33542933a38ac510b))
+
 ## [1.7.0](https://github.com/BROngineer/oh-my-env/compare/v1.6.5...v1.7.0) (2026-12-21)
 
 
