@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.7.0](https://github.com/BROngineer/oh-my-env/compare/v1.6.5...v1.7.0) (2026-12-21)
+
+
+### Features
+
+* allow apps configs and add lfk config ([#156](https://github.com/BROngineer/oh-my-env/issues/156)) ([c579e25](https://github.com/BROngineer/oh-my-env/commit/c579e25e929973d4304ab9ad78ef97574d04e9f8))
+
+
+### Miscellaneous
+
+* **deps:** update dependency claude to v2.1.353 ([#152](https://github.com/BROngineer/oh-my-env/issues/152)) ([39ddfae](https://github.com/BROngineer/oh-my-env/commit/39ddfae1937f9cd64f943d92337f83d893ce2e99))
+* **deps:** update renovatebot/github-action action to v48.0.4 ([#154](https://github.com/BROngineer/oh-my-env/issues/154)) ([430f071](https://github.com/BROngineer/oh-my-env/commit/430f0718e94494f2f1ede0d2b48f81e489c6675f))
+
 ## [1.6.5](https://github.com/BROngineer/oh-my-env/compare/v1.6.4...v1.6.5) (2026-12-19)
 
 
