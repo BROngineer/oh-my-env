@@ -28,7 +28,7 @@ clusterctl = {
     version = "1.15.1",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && clusterctl completion zsh > ${HOME}/.local/share/zsh/completions/_clusterctl"
 }
-awscli = "2.44.5"
+awscli = "2.44.8"
 yq = {
     version = "4.55.1",
     postinstall = "mkdir -p ${HOME}/.local/share/zsh/completions && yq completion zsh > ${HOME}/.local/share/zsh/completions/_yq"
