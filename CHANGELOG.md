@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.7.2](https://github.com/BROngineer/oh-my-env/compare/v1.7.1...v1.7.2) (2026-12-28)
+
+
+### Miscellaneous
+
+* **deps:** update amannn/action-semantic-pull-request action to v6.1.5 ([#160](https://github.com/BROngineer/oh-my-env/issues/160)) ([0926b52](https://github.com/BROngineer/oh-my-env/commit/0926b52096ec63a782f3ad3ffcb8f459016b82e7))
+* **deps:** update dependency awscli to v2.44.8 ([#158](https://github.com/BROngineer/oh-my-env/issues/158)) ([6ef77c8](https://github.com/BROngineer/oh-my-env/commit/6ef77c8b890025c5203c6ce0cfc0fc0b4a16784c))
+* **deps:** update dependency claude to v2.1.358 ([#159](https://github.com/BROngineer/oh-my-env/issues/159)) ([278b1ee](https://github.com/BROngineer/oh-my-env/commit/278b1ee0238e4cdeeb5ed4266a49952cd1697dde))
+
 ## [1.7.1](https://github.com/BROngineer/oh-my-env/compare/v1.7.0...v1.7.1) (2026-12-21)
 
 
