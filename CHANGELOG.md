@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.3](https://github.com/BROngineer/oh-my-env/compare/v1.7.2...v1.7.3) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** update dependency atuin to v18.30.1 ([#163](https://github.com/BROngineer/oh-my-env/issues/163)) ([31fca60](https://github.com/BROngineer/oh-my-env/commit/31fca60548bed2dcb32abfba9cf801366b110905))
+* **deps:** update dependency awscli to v2.44.11 ([#162](https://github.com/BROngineer/oh-my-env/issues/162)) ([5284460](https://github.com/BROngineer/oh-my-env/commit/5284460948e8f4d851f1f5226deec9de3e03f0b9))
+
 ## [1.7.2](https://github.com/BROngineer/oh-my-env/compare/v1.7.1...v1.7.2) (2026-12-28)
 
 
